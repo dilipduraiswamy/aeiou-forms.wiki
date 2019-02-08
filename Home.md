@@ -14,3 +14,10 @@ To Push Initial Project To Github
 > git remote add origin https://github.com/dilipduraiswamy/aeiou-forms.git
 
 > git push -u origin master
+
+Setup Angular Material
+
+> npm install --save @angular/material @angular/cdk @angular/animations
+
+> npm install --save hammerjs (For Tool Tips)
+
